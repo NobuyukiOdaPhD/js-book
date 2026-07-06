@@ -1,0 +1,20 @@
+let data6 = [56, 40, 26, 82, 19, 17, 73, 99];
+let [z00, z01, z02, z03] = data6;
+let [y00, y01, y02, y03, y04, y05, y06, y07, y08] = data6;
+let [, , , , , , a06, a07] = data6;
+
+console.log(z00);
+console.log(z01);
+console.log(z02);
+console.log(z03);
+console.log(y00);
+console.log(y01);
+console.log(y02);
+console.log(y03);
+console.log(y04);
+console.log(y05);
+console.log(y06);
+console.log(y07);
+console.log(y08);
+console.log(a06);
+console.log(a07);
